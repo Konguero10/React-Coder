@@ -1,0 +1,32 @@
+.cart-widget {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  height: 42px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #101828;
+}
+
+.cart-widget__icon {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.cart-widget__quantity {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #1769e0;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 22px;
+  text-align: center;
+}

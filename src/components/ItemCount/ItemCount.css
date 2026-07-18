@@ -1,0 +1,36 @@
+.item-count {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.item-count__controls {
+  display: grid;
+  grid-template-columns: 42px 64px 42px;
+  align-items: center;
+  width: fit-content;
+  overflow: hidden;
+  border: 1px solid #d0d7e2;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.item-count__controls button {
+  width: 42px;
+  height: 42px;
+  background: #eef4ff;
+  color: #175cd3;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.item-count__controls span {
+  text-align: center;
+  font-weight: 800;
+}
+
+.item-count__no-stock {
+  margin: 0;
+  color: #b42318;
+  font-weight: 800;
+}
